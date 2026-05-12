@@ -1,0 +1,272 @@
+{
+  "heading": "G8_Solving Expression With Exponents, Scientific Notation",
+  "topics": [
+    {
+      "heading": "Solving Expression With Exponents, Scientific Notation",
+      "questions": [
+        {
+          "questionNo": 1,
+          "question": [
+            "Simplify and express the answer with positive powers:<br>9⁷ ÷ 9²<br>= ______<span style='position:relative;top:-18px;font-size:0.8em;'>___super___<span style='position:relative;top:-18px;'>−</span>___super___</span><br>= ______<span style='position:relative;top:-18px;font-size:0.8em;'>___super___</span>"
+          ],
+          "input": ["", "", "", "", ""],
+          "answer": ["9", "7", "2", "9", "5"]
+        },
+        {
+          "questionNo": 2,
+          "question": [
+            "Simplify and express the answer with positive powers:<br>",
+            {
+              "fraction": {
+                "numerator": "4<sup>5</sup>",
+                "denominator": "4<sup>3</sup>"
+              }
+            },
+            "<br>= ______<span style='position:relative;top:-18px;font-size:0.8em;'>___super___<span style='position:relative;top:-18px;'>−</span>___super___</span><br>= ______<span style='position:relative;top:-18px;font-size:0.8em;'>___super___</span>"
+          ],
+          "input": ["", "", "", "", ""],
+          "answer": ["4", "5", "3", "4", "2"]
+        },
+        {
+          "questionNo": 3,
+          "question": [
+            "Simplify and express the answer with positive powers:<br>5⁶ ÷ 5⁹<br>= ______<span style='position:relative;top:-18px;font-size:0.8em;'>___super___<span style='position:relative;top:-18px;'>−</span>___super___</span><br>= ______<span style='position:relative;top:-18px;font-size:0.8em;'>___super___</span> = ",
+            {
+              "fraction": {
+                "numerator": "______",
+                "denominator": "_________super___"
+              }
+            }
+          ],
+          "input": ["", "", "", "", "", "", "", ""],
+          "answer": ["5", "6", "9", "5", "-3", "1", "5", "3"]
+        },
+        {
+          "questionNo": 4,
+          "question": [
+            "Simplify and express the answer with positive powers:<br>",
+            {
+              "fraction": {
+                "numerator": "8<sup>2</sup>",
+                "denominator": "8<sup>6</sup>"
+              }
+            },
+            "<br>= ______<span style='position:relative;top:-18px;font-size:0.8em;'>___super___<span style='position:relative;top:-18px;'>−</span>___super___</span><br>= ______<span style='position:relative;top:-18px;font-size:0.8em;'>___super___</span> = ",
+            {
+              "fraction": {
+                "numerator": "______",
+                "denominator": "_________super___"
+              }
+            }
+          ],
+          "input": ["", "", "", "", "", "", "", ""],
+          "answer": ["8", "2", "6", "8", "-4", "1", "8", "4"]
+        },
+        {
+          "questionNo": 5,
+          "question": [
+            "Write the value of 5⁰: <br>5⁰ = 5<sup>1-1</sup> = ",
+            {
+              "fraction": {
+                "numerator": "______<sup style='font-size:0.6em;'>1</sup>",
+                "denominator": "_________super___"
+              }
+            },
+            " = ",
+            { "fraction": { "numerator": "______", "denominator": "______" } },
+            " = ______"
+          ],
+          "input": ["", "", "", "", "", ""],
+          "answer": ["5", "5", "1", "5", "5", "1"]
+        },
+        {
+          "questionNo": 6,
+          "question": [
+            "Write the value of 19⁰:<br>19⁰ = 19<sup>1-1</sup> = ",
+            {
+              "fraction": {
+                "numerator": "______<sup style='font-size:0.6em;'>1</sup>",
+                "denominator": "_________super___"
+              }
+            },
+            " = ",
+            { "fraction": { "numerator": "______", "denominator": "______" } },
+            " = ______"
+          ],
+          "input": ["", "", "", "", "", ""],
+          "answer": ["19", "19", "1", "19", "19", "1"]
+        },
+        {
+          "questionNo": 7,
+          "question": [
+            "Simplify the following.<br>2³ × 5⁰ × 3²<br>= ______ × ______ × ______<br>= ______"
+          ],
+          "input": ["", "", "", ""],
+          "answer": ["8", "1", "9", "72"]
+        },
+        {
+          "questionNo": 8,
+          "question": [
+            "Evaluate and write the fraction in simplest form.<br>",
+            {
+              "fraction": {
+                "numerator": "4<sup>0</sup>",
+                "denominator": "5<sup>3</sup>"
+              }
+            },
+            " = ",
+            { "fraction": { "numerator": "______", "denominator": "______" } }
+          ],
+          "input": ["", ""],
+          "answer": ["1", "125"]
+        },
+        {
+          "questionNo": 9,
+          "question": [
+            "Evaluate the expression:<br><b>7² × 2²</b><br>= (______ × ______)___super___<br>= _________super___"
+          ],
+          "input": ["", "", "", "", ""],
+          "answer": ["7", "2", "2", "14", "2"]
+        },
+        {
+          "questionNo": 10,
+          "question": ["Which expression is equivalent to 8⁴ × 5⁴?"],
+          "options": [
+            "(40⁴)¹",
+            "40¹⁶",
+            "40⁸",
+            [{ "fraction": { "numerator": "1", "denominator": "40⁴" } }]
+          ],
+          "answer": 0
+        },
+        {
+          "questionNo": 11,
+          "question": ["Which expression is equivalent to 10⁷ × 10³?"],
+          "options": [
+            "(10²)⁶",
+            "(10⁵)²",
+            [{ "fraction": { "numerator": "1", "denominator": "10²¹" } }],
+            [{ "fraction": { "numerator": "1", "denominator": "10¹⁰" } }]
+          ],
+          "answer": 1
+        },
+
+        {
+          "questionNo": 12,
+          "question": [
+            "Select all the expressions that are equivalent to 5³ × 4³."
+          ],
+          "options": ["1 only", "1, 2 & 4 only", "2 & 3 only", "3 only"],
+          "answer": 1,
+          "image": "./assests/images/question/30.png"
+        },
+        {
+          "questionNo": 13,
+          "question": [
+            "Select all the expressions that are equivalent to 8² × 5²."
+          ],
+          "options": ["1 & 2 only", "1 & 3 only", "1 only", "2 & 4 only"],
+          "answer": 0,
+          "image": "./assests/images/question/31.png"
+        },
+        {
+          "questionNo": 14,
+          "question": [
+            "Select all the expressions that are equivalent to 9⁴/3⁴."
+          ],
+          "options": ["1 & 2 only", "1 only", "2 & 4 only", "3 only"],
+          "answer": 0,
+          "image": "./assests/images/question/32.png"
+        },
+        {
+          "questionNo": 15,
+          "question": [
+            "Write 54000 in scientific notation.<br><b>Move the decimal to make a number between 1 and 10</b><br>54000 → ______<br>The decimal moved ______ places to the ___dropdown___<br>The power of 10 is ______<br>The scientific notation of 54000 is<br>______  × 10___super___"
+          ],
+          "input": ["", "", "", "", ""],
+          "dropdown": [["right", "left"]],
+          "answer": ["5.4", "4", "left", "4", "5.4", "4"]
+        },
+        {
+          "questionNo": 16,
+          "question": [
+            "Write −630000 in scientific notation.<br><b>Move the decimal to make a number (without the sign) between 1 and 10</b><br>−630000 → ______<br>The decimal moved ______ places to the ___dropdown___<br>The power of 10 is ______<br>The scientific notation of −630000 is<br>______  × 10___super___"
+          ],
+          "input": ["", "", "", "", ""],
+          "dropdown": [["right", "left"]],
+          "answer": ["-6.3", "5", "left", "5", "-6.3", "5"]
+        },
+        {
+          "questionNo": 17,
+          "question": [
+            "Write 0.0072 in scientific notation.<br><b>Move the decimal to make a number between 1 and 10</b><br>0.0072 → ______<br>The decimal moved ______ places to the ___dropdown___<br>The power of 10 is ______<br>The scientific notation of 0.0072 is<br>______  × 10___super___"
+          ],
+          "input": ["", "", "", "", ""],
+          "dropdown": [["right", "left"]],
+          "answer": ["7.2", "3", "right", "-3", "7.2", "-3"]
+        },
+        {
+          "questionNo": 18,
+          "question": [
+            "Write −0.00036 in scientific notation.<br><b>Move the decimal to make a number (without the sign) between 1 and 10</b><br>−0.00036 → ______<br>The decimal moved ______ places to the ___dropdown___<br>The power of 10 is ______<br>The scientific notation of −0.00036 is<br>______  × 10___super___"
+          ],
+          "input": ["", "", "", "", ""],
+          "dropdown": [["right", "left"]],
+          "answer": ["-3.6", "4", "right", "-4", "-3.6", "-4"]
+        },
+        {
+          "questionNo": 19,
+          "question": [
+            "Arjun says: 3.2 = 32 × 10⁻¹<br>Riya says: 3.2 = 3.2 × 10⁰<br>Who is correct?"
+          ],
+          "options": ["Arjun", "Riya", "Neither"],
+          "answer": 1
+        },
+        {
+          "questionNo": 20,
+          "question": [
+            "Write 4.6 × 10³ in standard form.<br><b>The exponent is positive 3 so the decimal moves ______ places to the ___dropdown___</b><br>4.6 → ______<br>The standard form of 4.6 × 10³ is ______"
+          ],
+          "input": ["", "", "", ""],
+          "dropdown": [["right", "left"]],
+          "answer": ["3", "right", "4600", "4600"]
+        },
+        {
+          "questionNo": 21,
+          "question": [
+            "Write −8.3 × 10² in standard form.<br><b>The exponent is positive 2 so the decimal moves ______ places to the ___dropdown___</b><br>−8.3 → ______<br>The standard form of −8.3 × 10² is ______"
+          ],
+          "input": ["", "", "", ""],
+          "dropdown": [["right", "left"]],
+          "answer": ["2", "right", "-830", "-830"]
+        },
+        {
+          "questionNo": 22,
+          "question": [
+            "Write 7.25 × 10⁻² in standard form.<br><b>The exponent is negative 2 so the decimal moves ______ places to the ___dropdown___</b><br>7.25 → ______<br>The standard form of 7.25 × 10⁻² is ______"
+          ],
+          "input": ["", "", "", ""],
+          "dropdown": [["right", "left"]],
+          "answer": ["2", "left", "0.0725", "0.0725"]
+        },
+        {
+          "questionNo": 23,
+          "question": [
+            "Write −6.1 × 10⁻³ in standard form.<br><b>The exponent is negative 3 so the decimal moves ______ places to the ___dropdown___</b><br>−6.1 → ______<br>The standard form of −6.1 × 10⁻³ is ______"
+          ],
+          "input": ["", "", "", ""],
+          "dropdown": [["right", "left"]],
+          "answer": ["3", "left", "-0.0061", "-0.0061"]
+        },
+        {
+          "questionNo": 24,
+          "question": [
+            "Aarav says:<br>3.5 × 10⁻² = 350<br>Diya says:<br>3.5 × 10⁻² = 0.035<br>Who is correct?"
+          ],
+          "options": ["Aarav", "Diya", "Neither"],
+          "answer": 1
+        }
+      ]
+    }
+  ]
+}
